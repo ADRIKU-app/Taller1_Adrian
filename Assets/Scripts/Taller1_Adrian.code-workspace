@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"name": "Taller1_Adrian",
+			"path": "../.."
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"*.asset": "yaml",
+			"*.meta": "yaml",
+			"*.prefab": "yaml",
+			"*.unity": "yaml"
+		}
+	}
+}
